@@ -109,7 +109,7 @@ Get-FileHash MyShoppingList-v1.0.0.apk -Algorithm SHA256
 1.  Clone the repository:
 
     ``` bash
-    git clone https://github.com/YOUR_USERNAME/my-shopping-list.git
+    git clone https://github.com/karicodeworks/MyShoppingListApp.git
     ```
 
 2.  Open the project in Android Studio
